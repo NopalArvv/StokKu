@@ -1,0 +1,10 @@
+# Hasil kompilasi NetBeans
+build/
+dist/
+test/
+
+# Pengaturan pribadi NetBeans
+nbproject/private/
+
+# Data hasil pemakaian program
+data_barang.csv
